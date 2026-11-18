@@ -72,10 +72,10 @@
     "afterhours": {
       "schema_version": "p2.20.3",
       "phase": "afterhours",
-      "date": "2026-11-17",
-      "scheduled_at": "2026-11-17T15:30:00+08:00",
-      "checked_at": "2026-11-17T15:45:03.991372+08:00",
-      "actual_finished_at": "2026-11-17T15:30:03.815809+08:00",
+      "date": "2026-11-18",
+      "scheduled_at": "2026-11-18T15:30:00+08:00",
+      "checked_at": "2026-11-18T15:45:04.516215+08:00",
+      "actual_finished_at": "2026-11-18T15:30:03.472975+08:00",
       "status": "failed",
       "failed_step": "freshness",
       "reasons": [
@@ -99,38 +99,38 @@
       },
       "versions": {
         "preflight_data_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2",
-        "preflight_pages_commit": "8d2a354f36ce83f27a2cfab72ab058be79207da5"
+        "preflight_pages_commit": "45f25db0eca286c45ca6bca5f8589bd30c4738d4"
       },
       "retry": {
         "schema_version": "p2.20.2",
         "phase": "afterhours",
-        "date": "2026-11-17",
+        "date": "2026-11-18",
         "status": "blocked_preflight",
         "reason": "預檢未通過：tw-limitup-trading-playbook 執行環境仍有未提交變更：data/daily/2026-11-16.json",
         "attempts": [],
-        "recorded_at": "2026-11-17T15:30:03.815809+08:00"
+        "recorded_at": "2026-11-18T15:30:03.472975+08:00"
       },
       "publication": {},
       "freshness": {
         "schema_version": "p2.21",
-        "checked_at": "2026-11-17T15:45:04.029938+08:00",
-        "as_of_date": "2026-11-17",
+        "checked_at": "2026-11-18T15:45:04.556702+08:00",
+        "as_of_date": "2026-11-18",
         "calendar_source": "official_cache",
         "market_day": {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "status": "trading",
           "source": "weekday",
           "reason": "一般交易日"
         },
-        "previous_trading_date": "2026-11-16",
-        "next_trading_date": "2026-11-18",
+        "previous_trading_date": "2026-11-17",
+        "next_trading_date": "2026-11-19",
         "latest_data_date": "2026-11-16",
-        "expected_latest_data_date": "2026-11-17",
+        "expected_latest_data_date": "2026-11-18",
         "is_stale": true,
         "expectations": {
           "d1_0915": {
             "due": true,
-            "ready": true
+            "ready": false
           },
           "afterhours": {
             "due": true,
