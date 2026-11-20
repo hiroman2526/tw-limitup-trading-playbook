@@ -1,6 +1,6 @@
 {
   "schema_version": "p2.21",
-  "checked_at": "2026-11-20T09:20:04.965295+08:00",
+  "checked_at": "2026-11-20T15:45:03.506807+08:00",
   "as_of_date": "2026-11-20",
   "calendar_source": "official_cache",
   "market_day": {
@@ -12,16 +12,16 @@
   "previous_trading_date": "2026-11-19",
   "next_trading_date": "2026-11-23",
   "latest_data_date": "2026-11-16",
-  "expected_latest_data_date": "2026-11-19",
-  "is_stale": false,
+  "expected_latest_data_date": "2026-11-20",
+  "is_stale": true,
   "expectations": {
     "d1_0915": {
       "due": true,
       "ready": false
     },
     "afterhours": {
-      "due": false,
-      "ready": null
+      "due": true,
+      "ready": false
     }
   }
 }
