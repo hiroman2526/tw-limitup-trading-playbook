@@ -1,27 +1,27 @@
 {
   "schema_version": "p2.21",
-  "checked_at": "2026-11-20T15:45:03.506807+08:00",
-  "as_of_date": "2026-11-20",
+  "checked_at": "2026-11-23T09:20:01.832647+08:00",
+  "as_of_date": "2026-11-23",
   "calendar_source": "official_cache",
   "market_day": {
-    "date": "2026-11-20",
+    "date": "2026-11-23",
     "status": "trading",
     "source": "weekday",
     "reason": "一般交易日"
   },
-  "previous_trading_date": "2026-11-19",
-  "next_trading_date": "2026-11-23",
+  "previous_trading_date": "2026-11-20",
+  "next_trading_date": "2026-11-24",
   "latest_data_date": "2026-11-16",
   "expected_latest_data_date": "2026-11-20",
-  "is_stale": true,
+  "is_stale": false,
   "expectations": {
     "d1_0915": {
       "due": true,
       "ready": false
     },
     "afterhours": {
-      "due": true,
-      "ready": false
+      "due": false,
+      "ready": null
     }
   }
 }
