@@ -1,7 +1,7 @@
 {
   "schema_version": "p2.20.1",
-  "checked_at": "2026-11-23T15:20:05.104040+08:00",
-  "phase": "afterhours",
+  "checked_at": "2026-11-24T09:10:06.743781+08:00",
+  "phase": "d1",
   "status": "failed",
   "errors": [
     "tw-limitup-trading-playbook 執行環境仍有未提交變更：data/daily/2026-11-16.json"
@@ -23,12 +23,12 @@
     "pages": {
       "path": "/Users/suh/.local/share/tw-stock-runtime/tw-limitup-trading-playbook",
       "exists": true,
-      "before_commit": "231ab44ab867fd0aa47bdeb57e2ccd248f6e65c6",
+      "before_commit": "2bc86734403b9ff25e24221825459c3073c85680",
       "dirty_before_sync": true,
       "ignored_generated_changes_before_sync": [],
       "sync_exit_code": 128,
       "sync_message": "error: cannot pull with rebase: You have unstaged changes.\nerror: Please commit or stash them.",
-      "commit": "231ab44ab867fd0aa47bdeb57e2ccd248f6e65c6",
+      "commit": "2bc86734403b9ff25e24221825459c3073c85680",
       "origin_main": "80ba8b2656dda95d7e76b8f6ed87f06f52db6824",
       "dirty_after_sync": true,
       "ignored_generated_changes_after_sync": []
