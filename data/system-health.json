@@ -3,10 +3,10 @@
     "d1": {
       "schema_version": "p2.20.3",
       "phase": "d1",
-      "date": "2026-12-01",
-      "scheduled_at": "2026-12-01T09:16:00+08:00",
-      "checked_at": "2026-12-01T09:20:02.673856+08:00",
-      "actual_finished_at": "2026-12-01T09:16:04.590367+08:00",
+      "date": "2026-12-02",
+      "scheduled_at": "2026-12-02T09:16:00+08:00",
+      "checked_at": "2026-12-02T09:20:02.940540+08:00",
+      "actual_finished_at": "2026-12-02T09:16:05.947326+08:00",
       "status": "failed",
       "failed_step": "retry",
       "reasons": [
@@ -29,33 +29,33 @@
       },
       "versions": {
         "preflight_data_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2",
-        "preflight_pages_commit": "11e814af1d32e9754ee81fe9543921c03609cdf9"
+        "preflight_pages_commit": "08101c36948cb5ea241b25408526c451ce337383"
       },
       "retry": {
         "schema_version": "p2.20.2",
         "phase": "d1",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "status": "blocked_preflight",
         "reason": "預檢未通過：tw-limitup-trading-playbook 執行環境仍有未提交變更：data/daily/2026-11-16.json",
         "attempts": [],
-        "recorded_at": "2026-12-01T09:16:04.590367+08:00"
+        "recorded_at": "2026-12-02T09:16:05.947326+08:00"
       },
       "publication": {},
       "freshness": {
         "schema_version": "p2.21",
-        "checked_at": "2026-12-01T09:20:02.712514+08:00",
-        "as_of_date": "2026-12-01",
+        "checked_at": "2026-12-02T09:20:02.978977+08:00",
+        "as_of_date": "2026-12-02",
         "calendar_source": "official_cache",
         "market_day": {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "status": "trading",
           "source": "weekday",
           "reason": "一般交易日"
         },
-        "previous_trading_date": "2026-11-30",
-        "next_trading_date": "2026-12-02",
+        "previous_trading_date": "2026-12-01",
+        "next_trading_date": "2026-12-03",
         "latest_data_date": "2026-11-16",
-        "expected_latest_data_date": "2026-11-30",
+        "expected_latest_data_date": "2026-12-01",
         "is_stale": false,
         "expectations": {
           "d1_0915": {
