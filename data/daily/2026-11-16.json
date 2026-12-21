@@ -19,15 +19,24 @@
     "partial_market_dates": {},
     "risk_snapshot_ready": true,
     "regime_0915_ready": true,
-    "regime_0915_date": "2026-11-16",
-    "regime_0915_applies_to": "d1_watch",
-    "market_regime_0915": "WEAK",
-    "taiex_return_0915": -0.022664620039967942,
+    "regime_0915_date": "2026-11-17",
+    "regime_0915_applies_to": "d0_candidates",
+    "market_regime_0915": "NEUTRAL",
+    "taiex_return_0915": 0.0013484379172750138,
     "eps_snapshot_stock_count": 1868,
     "warning_snapshot_row_count": 11,
-    "limitations": [
-      "2026-11-16 盤後 D0 候選須等待下一交易日 09:15 大盤資料，尚不可標示可交易。"
-    ]
+    "limitations": [],
+    "d0_eligible_count": 0,
+    "d0_regime_0915_date": "2026-11-17",
+    "d1_quote_coverage": {
+      "candidate_count": 1,
+      "covered_count": 0,
+      "coverage_pct": 0.0,
+      "source_counts": {},
+      "missing_stock_ids": [
+        "2471"
+      ]
+    }
   },
   "d0_candidates": [
     {
@@ -46,7 +55,7 @@
       "possible_disposition_next_day": false,
       "currently_disposed_snapshot": false,
       "risk_flags_trade_ready": true,
-      "next_step": "Wait for next trading day 09:15 market regime; D1 open watch; avoid direct chase if D1 open gap >5%",
+      "next_step": "09:15 個股報價資料不足，已排除此檔；不以缺失資料產生交易判斷。",
       "industry_code": "30",
       "industry": "資訊服務業",
       "industry_candidate_count": 1,
@@ -62,7 +71,28 @@
       "disposition_status": "CLEAR",
       "disposition_snapshot_date": "2026-11-16",
       "disposition_sources": [],
-      "market_regime_0915": "PENDING_NEXT_TRADING_DAY"
+      "market_regime_0915": "NEUTRAL",
+      "d1_trade_date": "2026-11-17",
+      "taiex_return_0915": 0.0013484379172750138,
+      "d1_open": "",
+      "price_0915": "",
+      "d1_open_gap_pct": "",
+      "stock_return_0915": "",
+      "stock_minus_taiex_return_pp": "",
+      "above_intraday_mean_0915": false,
+      "intraday_mean_available_0915": false,
+      "above_opening_low_0915": false,
+      "d1_decision_status": "REJECT",
+      "d1_decision_reason": "09:15 個股報價資料不足，已排除此檔；不以缺失資料產生交易判斷。",
+      "d1_decision_ready": false,
+      "d1_quote_source": "09:15 個股報價不足",
+      "paper_trade_rule_version": "p2.11_v2",
+      "paper_entry_trigger_price": "",
+      "stop_loss_price": 73.1,
+      "ux_trade_blocked": true,
+      "ux_trade_block_reason_code": "QUOTE_MISSING",
+      "risk_geometry_valid": true,
+      "risk_distance_pct": null
     }
   ],
   "d1_watch": [
@@ -223,5 +253,16 @@
       "corporate_action_type": "",
       "corporate_action_detail": ""
     }
-  ]
+  ],
+  "d0_decision_ready": true,
+  "d0_decision_date": "2026-11-17",
+  "d1_quote_coverage": {
+    "candidate_count": 1,
+    "covered_count": 0,
+    "coverage_pct": 0.0,
+    "source_counts": {},
+    "missing_stock_ids": [
+      "2471"
+    ]
+  }
 }
