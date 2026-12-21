@@ -90,11 +90,11 @@
     "p2.31_d2_reclaim_primary_gap_v1": {
       "label": "D2+高量重返（影子）",
       "normal": {
-        "candidate_count": 1,
+        "candidate_count": 4,
         "confirmed_entry_count": 0,
         "settled_count": 0,
-        "no_entry_count": 0,
-        "data_incomplete_count": 0,
+        "no_entry_count": 1,
+        "data_incomplete_count": 2,
         "average_net_return": null,
         "median_net_return": null,
         "win_rate": null,
@@ -104,11 +104,11 @@
         "largest_winner_profit_contribution": null
       },
       "stress": {
-        "candidate_count": 1,
+        "candidate_count": 4,
         "confirmed_entry_count": 0,
         "settled_count": 0,
-        "no_entry_count": 0,
-        "data_incomplete_count": 0,
+        "no_entry_count": 1,
+        "data_incomplete_count": 2,
         "average_net_return": null,
         "median_net_return": null,
         "win_rate": null,
@@ -662,11 +662,11 @@
     "p2.31_d2_reclaim_primary_gap_v1": {
       "sector_confirmation": {
         "False": {
-          "candidate_count": 1,
+          "candidate_count": 4,
           "confirmed_entry_count": 0,
           "settled_count": 0,
-          "no_entry_count": 0,
-          "data_incomplete_count": 0,
+          "no_entry_count": 1,
+          "data_incomplete_count": 2,
           "average_net_return": null,
           "median_net_return": null,
           "win_rate": null,
@@ -683,6 +683,20 @@
           "settled_count": 0,
           "no_entry_count": 0,
           "data_incomplete_count": 0,
+          "average_net_return": null,
+          "median_net_return": null,
+          "win_rate": null,
+          "profit_factor": null,
+          "stop_loss_rate": null,
+          "max_drawdown_equal_weight": null,
+          "largest_winner_profit_contribution": null
+        },
+        "資料不足": {
+          "candidate_count": 3,
+          "confirmed_entry_count": 0,
+          "settled_count": 0,
+          "no_entry_count": 1,
+          "data_incomplete_count": 2,
           "average_net_return": null,
           "median_net_return": null,
           "win_rate": null,
