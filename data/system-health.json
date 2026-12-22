@@ -3,24 +3,19 @@
     "d1": {
       "schema_version": "p2.20.3",
       "phase": "d1",
-      "date": "2026-12-21",
-      "scheduled_at": "2026-12-21T09:16:00+08:00",
-      "checked_at": "2026-12-21T09:20:05.157359+08:00",
-      "actual_finished_at": "2026-12-21T09:16:02.142389+08:00",
-      "status": "failed",
-      "failed_step": "retry",
+      "date": "2026-12-22",
+      "scheduled_at": "2026-12-22T09:16:00+08:00",
+      "checked_at": "2026-12-22T09:20:04.589966+08:00",
+      "actual_finished_at": null,
+      "status": "skipped",
+      "failed_step": null,
       "reasons": [
-        "沒有前一日候選資料，無須產生 D1 判斷",
-        "主排程重試後仍失敗"
+        "沒有前一日候選資料，無須產生 D1 判斷"
       ],
       "steps": {
         "dashboard_data": {
           "status": "skipped",
           "detail": "沒有前一日候選資料，無須產生 D1 判斷"
-        },
-        "retry": {
-          "status": "failed",
-          "detail": "主排程重試後仍失敗"
         },
         "freshness": {
           "status": "ok",
@@ -29,33 +24,24 @@
       },
       "versions": {
         "preflight_data_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2",
-        "preflight_pages_commit": "5bd2228b26ed4f11955074d3abaf9702fdb446bf"
-      },
-      "retry": {
-        "schema_version": "p2.20.2",
-        "phase": "d1",
-        "date": "2026-12-21",
-        "status": "blocked_preflight",
-        "reason": "預檢未通過：tw-limitup-trading-playbook 執行環境仍有未提交變更：data/daily/2026-11-16.json",
-        "attempts": [],
-        "recorded_at": "2026-12-21T09:16:02.142389+08:00"
+        "preflight_pages_commit": "7b11e8875475d4a0ae1939fd344dfd5c980457cd"
       },
       "publication": {},
       "freshness": {
         "schema_version": "p2.21",
-        "checked_at": "2026-12-21T09:20:05.194943+08:00",
-        "as_of_date": "2026-12-21",
+        "checked_at": "2026-12-22T09:20:04.628311+08:00",
+        "as_of_date": "2026-12-22",
         "calendar_source": "official_cache",
         "market_day": {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "trading",
           "source": "weekday",
           "reason": "一般交易日"
         },
-        "previous_trading_date": "2026-12-18",
-        "next_trading_date": "2026-12-22",
-        "latest_data_date": "2026-11-16",
-        "expected_latest_data_date": "2026-12-18",
+        "previous_trading_date": "2026-12-21",
+        "next_trading_date": "2026-12-23",
+        "latest_data_date": "2026-12-21",
+        "expected_latest_data_date": "2026-12-21",
         "is_stale": false,
         "expectations": {
           "d1_0915": {
