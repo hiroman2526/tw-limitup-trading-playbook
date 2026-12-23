@@ -1,16 +1,16 @@
 {
   "schema_version": "p2.24",
   "rule_version": "p2.11_v2",
-  "decision_day_count": 42,
+  "decision_day_count": 43,
   "minimum_decision_days": 20,
   "status": "ready_for_review",
   "overall": {
-    "candidate_count": 148,
-    "settled_count": 81,
-    "avg_net_return": -0.015036411089231524,
-    "median_net_return": -0.014682242990654234,
-    "win_rate": 0.2962962962962963,
-    "stop_loss_rate": 0.08783783783783784,
+    "candidate_count": 149,
+    "settled_count": 82,
+    "avg_net_return": -0.014766993076902022,
+    "median_net_return": -0.014335626989832592,
+    "win_rate": 0.3048780487804878,
+    "stop_loss_rate": 0.087248322147651,
     "max_drawdown_equal_weight": -1.2645808771751224
   },
   "unsettled_count": 10,
@@ -60,12 +60,12 @@
   "splits": {
     "setup_type": {
       "B": {
-        "candidate_count": 148,
-        "settled_count": 81,
-        "avg_net_return": -0.015036411089231524,
-        "median_net_return": -0.014682242990654234,
-        "win_rate": 0.2962962962962963,
-        "stop_loss_rate": 0.08783783783783784,
+        "candidate_count": 149,
+        "settled_count": 82,
+        "avg_net_return": -0.014766993076902022,
+        "median_net_return": -0.014335626989832592,
+        "win_rate": 0.3048780487804878,
+        "stop_loss_rate": 0.087248322147651,
         "max_drawdown_equal_weight": -1.2645808771751224
       }
     },
@@ -80,12 +80,12 @@
         "max_drawdown_equal_weight": null
       },
       "NEUTRAL": {
-        "candidate_count": 97,
-        "settled_count": 77,
-        "avg_net_return": -0.015124880082835428,
-        "median_net_return": -0.014682242990654234,
-        "win_rate": 0.2987012987012987,
-        "stop_loss_rate": 0.12371134020618557,
+        "candidate_count": 98,
+        "settled_count": 78,
+        "avg_net_return": -0.014840511544314618,
+        "median_net_return": -0.014335626989832592,
+        "win_rate": 0.3076923076923077,
+        "stop_loss_rate": 0.12244897959183673,
         "max_drawdown_equal_weight": -1.1646157663783283
       },
       "STRONG": {
@@ -109,12 +109,12 @@
     },
     "liquidity_tier": {
       "": {
-        "candidate_count": 148,
-        "settled_count": 81,
-        "avg_net_return": -0.015036411089231524,
-        "median_net_return": -0.014682242990654234,
-        "win_rate": 0.2962962962962963,
-        "stop_loss_rate": 0.08783783783783784,
+        "candidate_count": 149,
+        "settled_count": 82,
+        "avg_net_return": -0.014766993076902022,
+        "median_net_return": -0.014335626989832592,
+        "win_rate": 0.3048780487804878,
+        "stop_loss_rate": 0.087248322147651,
         "max_drawdown_equal_weight": -1.2645808771751224
       }
     },
@@ -129,12 +129,12 @@
         "max_drawdown_equal_weight": null
       },
       "False": {
-        "candidate_count": 77,
-        "settled_count": 36,
-        "avg_net_return": -0.017157846907706414,
-        "median_net_return": -0.01817120758165874,
-        "win_rate": 0.2777777777777778,
-        "stop_loss_rate": 0.1038961038961039,
+        "candidate_count": 78,
+        "settled_count": 37,
+        "avg_net_return": -0.016503422236639007,
+        "median_net_return": -0.01798929336188448,
+        "win_rate": 0.2972972972972973,
+        "stop_loss_rate": 0.10256410256410256,
         "max_drawdown_equal_weight": -0.6643140676247994
       },
       "True": {
@@ -176,12 +176,12 @@
         "max_drawdown_equal_weight": null
       },
       "WATCH": {
-        "candidate_count": 93,
-        "settled_count": 81,
-        "avg_net_return": -0.015036411089231524,
-        "median_net_return": -0.014682242990654234,
-        "win_rate": 0.2962962962962963,
-        "stop_loss_rate": 0.13978494623655913,
+        "candidate_count": 94,
+        "settled_count": 82,
+        "avg_net_return": -0.014766993076902022,
+        "median_net_return": -0.014335626989832592,
+        "win_rate": 0.3048780487804878,
+        "stop_loss_rate": 0.13829787234042554,
         "max_drawdown_equal_weight": -1.2645808771751224
       }
     }
