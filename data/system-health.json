@@ -3,10 +3,10 @@
     "d1": {
       "schema_version": "p2.20.3",
       "phase": "d1",
-      "date": "2026-12-23",
-      "scheduled_at": "2026-12-23T09:16:00+08:00",
-      "checked_at": "2026-12-23T09:20:06.055673+08:00",
-      "actual_finished_at": "2026-12-23T09:16:48.450868+08:00",
+      "date": "2026-12-24",
+      "scheduled_at": "2026-12-24T09:16:00+08:00",
+      "checked_at": "2026-12-24T09:20:04.389828+08:00",
+      "actual_finished_at": "2026-12-24T09:16:41.421757+08:00",
       "status": "ok",
       "failed_step": null,
       "reasons": [],
@@ -42,57 +42,57 @@
       },
       "versions": {
         "preflight_data_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2",
-        "preflight_pages_commit": "2906d3a41b3690e5c9931c350c85c9ab63ed4de8",
-        "pages_local_commit": "b67b5f67a87c25c42ec41b19a3841d1e916dc4b2",
-        "pages_remote_commit": "b67b5f67a87c25c42ec41b19a3841d1e916dc4b2",
+        "preflight_pages_commit": "731ae6b17f94d20e69b0f025b39cbc16f290466b",
+        "pages_local_commit": "1434d162be5ee6260a2218a0b50d3dd95ec3583e",
+        "pages_remote_commit": "1434d162be5ee6260a2218a0b50d3dd95ec3583e",
         "data_runtime_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2"
       },
       "retry": {
         "schema_version": "p2.20.2",
         "phase": "d1",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "status": "ok",
         "retry_delay_seconds": 0,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-23T09:16:04.089163+08:00",
-            "finished_at": "2026-12-23T09:16:48.450868+08:00",
+            "started_at": "2026-12-24T09:16:04.464756+08:00",
+            "finished_at": "2026-12-24T09:16:41.421757+08:00",
             "exit_code": 0,
-            "stdout_tail": "{\"status\": \"published\", \"failed_step\": null, \"reason\": \"\", \"detail\": \"To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\\n   24a76fc..b67b5f6  main -> main\", \"schema_version\": \"p2.20.4\", \"phase\": \"d1\", \"date\": \"2026-12-23\", \"local_data_saved\": true, \"local_commit_created\": true, \"local_commit_detail\": \"[main b67b5f6] data: publish D1 09:15 decision\\n 1 file changed, 53 insertions(+), 10 deletions(-)\", \"recorded_at\": \"2026-12-23T09:16:46.378613+08:00\"}\n",
+            "stdout_tail": "{\"status\": \"published\", \"failed_step\": null, \"reason\": \"\", \"detail\": \"To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\\n   4f04bb8..1434d16  main -> main\", \"schema_version\": \"p2.20.4\", \"phase\": \"d1\", \"date\": \"2026-12-24\", \"local_data_saved\": true, \"local_commit_created\": true, \"local_commit_detail\": \"[main 1434d16] data: publish D1 09:15 decision\\n 1 file changed, 80 insertions(+), 12 deletions(-)\", \"recorded_at\": \"2026-12-24T09:16:39.370111+08:00\"}\n",
             "stderr_tail": ""
           }
         ],
-        "recorded_at": "2026-12-23T09:16:48.450928+08:00"
+        "recorded_at": "2026-12-24T09:16:41.421803+08:00"
       },
       "publication": {
         "status": "published",
         "failed_step": null,
         "reason": "",
-        "detail": "To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\n   24a76fc..b67b5f6  main -> main",
+        "detail": "To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\n   4f04bb8..1434d16  main -> main",
         "schema_version": "p2.20.4",
         "phase": "d1",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "local_data_saved": true,
         "local_commit_created": true,
-        "local_commit_detail": "[main b67b5f6] data: publish D1 09:15 decision\n 1 file changed, 53 insertions(+), 10 deletions(-)",
-        "recorded_at": "2026-12-23T09:16:46.378613+08:00"
+        "local_commit_detail": "[main 1434d16] data: publish D1 09:15 decision\n 1 file changed, 80 insertions(+), 12 deletions(-)",
+        "recorded_at": "2026-12-24T09:16:39.370111+08:00"
       },
       "freshness": {
         "schema_version": "p2.21",
-        "checked_at": "2026-12-23T09:20:06.105035+08:00",
-        "as_of_date": "2026-12-23",
+        "checked_at": "2026-12-24T09:20:04.434822+08:00",
+        "as_of_date": "2026-12-24",
         "calendar_source": "official_cache",
         "market_day": {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "status": "trading",
           "source": "weekday",
           "reason": "一般交易日"
         },
-        "previous_trading_date": "2026-12-22",
-        "next_trading_date": "2026-12-24",
-        "latest_data_date": "2026-12-22",
-        "expected_latest_data_date": "2026-12-22",
+        "previous_trading_date": "2026-12-23",
+        "next_trading_date": "2026-12-28",
+        "latest_data_date": "2026-12-23",
+        "expected_latest_data_date": "2026-12-23",
         "is_stale": false,
         "expectations": {
           "d1_0915": {
