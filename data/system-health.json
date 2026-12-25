@@ -3,109 +3,57 @@
     "d1": {
       "schema_version": "p2.20.3",
       "phase": "d1",
-      "date": "2026-12-24",
-      "scheduled_at": "2026-12-24T09:16:00+08:00",
-      "checked_at": "2026-12-24T09:20:04.389828+08:00",
-      "actual_finished_at": "2026-12-24T09:16:41.421757+08:00",
-      "status": "ok",
+      "date": "2026-12-25",
+      "scheduled_at": "2026-12-25T09:16:00+08:00",
+      "checked_at": "2026-12-25T09:20:05.052089+08:00",
+      "actual_finished_at": null,
+      "status": "skipped",
       "failed_step": null,
-      "reasons": [],
+      "reasons": [
+        "沒有前一日候選資料，無須產生 D1 判斷"
+      ],
       "steps": {
         "dashboard_data": {
-          "status": "ok",
-          "detail": "D1 09:15 判斷已完成"
-        },
-        "regime_evidence": {
-          "status": "ok",
-          "detail": "09:15 大盤證據與 Dashboard／個股判斷一致"
-        },
-        "retry": {
-          "status": "ok",
-          "detail": "第一次完成"
+          "status": "skipped",
+          "detail": "沒有前一日候選資料，無須產生 D1 判斷"
         },
         "freshness": {
           "status": "ok",
           "detail": "交易日曆與資料新鮮度已更新"
-        },
-        "pages_git": {
-          "status": "ok",
-          "detail": "GitHub main 已同步"
-        },
-        "public_dashboard": {
-          "status": "ok",
-          "detail": "看盤頁與每日資料均可公開讀取"
-        },
-        "telegram": {
-          "status": "ok",
-          "detail": "交易摘要已送達"
         }
       },
       "versions": {
         "preflight_data_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2",
-        "preflight_pages_commit": "731ae6b17f94d20e69b0f025b39cbc16f290466b",
-        "pages_local_commit": "1434d162be5ee6260a2218a0b50d3dd95ec3583e",
-        "pages_remote_commit": "1434d162be5ee6260a2218a0b50d3dd95ec3583e",
-        "data_runtime_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2"
+        "preflight_pages_commit": "9d6f70de0e1695209dde4efe461346926e1dd0bb"
       },
-      "retry": {
-        "schema_version": "p2.20.2",
-        "phase": "d1",
-        "date": "2026-12-24",
-        "status": "ok",
-        "retry_delay_seconds": 0,
-        "attempts": [
-          {
-            "attempt": 1,
-            "started_at": "2026-12-24T09:16:04.464756+08:00",
-            "finished_at": "2026-12-24T09:16:41.421757+08:00",
-            "exit_code": 0,
-            "stdout_tail": "{\"status\": \"published\", \"failed_step\": null, \"reason\": \"\", \"detail\": \"To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\\n   4f04bb8..1434d16  main -> main\", \"schema_version\": \"p2.20.4\", \"phase\": \"d1\", \"date\": \"2026-12-24\", \"local_data_saved\": true, \"local_commit_created\": true, \"local_commit_detail\": \"[main 1434d16] data: publish D1 09:15 decision\\n 1 file changed, 80 insertions(+), 12 deletions(-)\", \"recorded_at\": \"2026-12-24T09:16:39.370111+08:00\"}\n",
-            "stderr_tail": ""
-          }
-        ],
-        "recorded_at": "2026-12-24T09:16:41.421803+08:00"
-      },
-      "publication": {
-        "status": "published",
-        "failed_step": null,
-        "reason": "",
-        "detail": "To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\n   4f04bb8..1434d16  main -> main",
-        "schema_version": "p2.20.4",
-        "phase": "d1",
-        "date": "2026-12-24",
-        "local_data_saved": true,
-        "local_commit_created": true,
-        "local_commit_detail": "[main 1434d16] data: publish D1 09:15 decision\n 1 file changed, 80 insertions(+), 12 deletions(-)",
-        "recorded_at": "2026-12-24T09:16:39.370111+08:00"
-      },
+      "publication": {},
       "freshness": {
         "schema_version": "p2.21",
-        "checked_at": "2026-12-24T09:20:04.434822+08:00",
-        "as_of_date": "2026-12-24",
+        "checked_at": "2026-12-25T09:20:05.092400+08:00",
+        "as_of_date": "2026-12-25",
         "calendar_source": "official_cache",
         "market_day": {
-          "date": "2026-12-24",
-          "status": "trading",
-          "source": "weekday",
-          "reason": "一般交易日"
+          "date": "2026-12-25",
+          "status": "closed",
+          "source": "twse_calendar",
+          "reason": "行憲紀念日"
         },
-        "previous_trading_date": "2026-12-23",
+        "previous_trading_date": "2026-12-24",
         "next_trading_date": "2026-12-28",
-        "latest_data_date": "2026-12-23",
-        "expected_latest_data_date": "2026-12-23",
+        "latest_data_date": "2026-12-24",
+        "expected_latest_data_date": "2026-12-24",
         "is_stale": false,
         "expectations": {
           "d1_0915": {
-            "due": true,
-            "ready": true
+            "due": false,
+            "ready": null
           },
           "afterhours": {
             "due": false,
             "ready": null
           }
         }
-      },
-      "telegram_delivery_status": "sent"
+      }
     },
     "afterhours": {
       "schema_version": "p2.20.3",
