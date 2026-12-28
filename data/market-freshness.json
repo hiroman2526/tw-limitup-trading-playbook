@@ -1,23 +1,23 @@
 {
   "schema_version": "p2.21",
-  "checked_at": "2026-12-25T15:45:05.165338+08:00",
-  "as_of_date": "2026-12-25",
+  "checked_at": "2026-12-28T09:20:00.204058+08:00",
+  "as_of_date": "2026-12-28",
   "calendar_source": "official_cache",
   "market_day": {
-    "date": "2026-12-25",
-    "status": "closed",
-    "source": "twse_calendar",
-    "reason": "行憲紀念日"
+    "date": "2026-12-28",
+    "status": "trading",
+    "source": "weekday",
+    "reason": "一般交易日"
   },
   "previous_trading_date": "2026-12-24",
-  "next_trading_date": "2026-12-28",
+  "next_trading_date": "2026-12-29",
   "latest_data_date": "2026-12-24",
   "expected_latest_data_date": "2026-12-24",
   "is_stale": false,
   "expectations": {
     "d1_0915": {
-      "due": false,
-      "ready": null
+      "due": true,
+      "ready": true
     },
     "afterhours": {
       "due": false,
