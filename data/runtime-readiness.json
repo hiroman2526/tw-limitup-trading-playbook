@@ -1,7 +1,7 @@
 {
   "schema_version": "p2.20.1",
-  "checked_at": "2026-12-28T09:10:07.197685+08:00",
-  "phase": "d1",
+  "checked_at": "2026-12-28T15:20:04.060640+08:00",
+  "phase": "afterhours",
   "status": "ok",
   "errors": [],
   "versions": {
@@ -21,13 +21,13 @@
     "pages": {
       "path": "/Users/suh/.local/share/tw-stock-runtime/tw-limitup-trading-playbook",
       "exists": true,
-      "before_commit": "ca90cbc11ffc4b95a68c4160490c90aa0ae5a5bc",
+      "before_commit": "ee1026d5c6330af6f7d7fc6a7dcbbfb385a1f9be",
       "dirty_before_sync": false,
       "ignored_generated_changes_before_sync": [],
       "sync_exit_code": 0,
       "sync_message": "Already up to date.",
-      "commit": "ca90cbc11ffc4b95a68c4160490c90aa0ae5a5bc",
-      "origin_main": "ca90cbc11ffc4b95a68c4160490c90aa0ae5a5bc",
+      "commit": "ee1026d5c6330af6f7d7fc6a7dcbbfb385a1f9be",
+      "origin_main": "ee1026d5c6330af6f7d7fc6a7dcbbfb385a1f9be",
       "dirty_after_sync": false,
       "ignored_generated_changes_after_sync": []
     }
