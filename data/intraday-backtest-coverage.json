@@ -1,7 +1,7 @@
 {
   "schema_version": "p2.25",
   "minimum_decision_days": 60,
-  "available_decision_days": 42,
+  "available_decision_days": 43,
   "available_dates": [
     "2026-07-09",
     "2026-07-14",
@@ -44,12 +44,13 @@
     "2026-11-16",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-28"
   ],
-  "candidate_count": 142,
+  "candidate_count": 143,
   "data_incomplete_count": 0,
   "provider_counts": {
-    "Fugle": 140,
+    "Fugle": 141,
     "未取得完整分鐘線": 2
   },
   "finmind_unavailable_observations": 0,
