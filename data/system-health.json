@@ -3,10 +3,10 @@
     "d1": {
       "schema_version": "p2.20.3",
       "phase": "d1",
-      "date": "2026-12-28",
-      "scheduled_at": "2026-12-28T09:16:00+08:00",
-      "checked_at": "2026-12-28T09:20:00.164822+08:00",
-      "actual_finished_at": "2026-12-28T09:18:14.318603+08:00",
+      "date": "2026-12-29",
+      "scheduled_at": "2026-12-29T09:16:00+08:00",
+      "checked_at": "2026-12-29T09:20:05.622988+08:00",
+      "actual_finished_at": "2026-12-29T09:17:43.251080+08:00",
       "status": "ok",
       "failed_step": null,
       "reasons": [],
@@ -21,7 +21,7 @@
         },
         "retry": {
           "status": "ok",
-          "detail": "第一次失敗後已恢復"
+          "detail": "第一次完成"
         },
         "freshness": {
           "status": "ok",
@@ -42,65 +42,57 @@
       },
       "versions": {
         "preflight_data_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2",
-        "preflight_pages_commit": "ca90cbc11ffc4b95a68c4160490c90aa0ae5a5bc",
-        "pages_local_commit": "54f0dc75ca6606c138f5cb95d7c713b0a00dde43",
-        "pages_remote_commit": "54f0dc75ca6606c138f5cb95d7c713b0a00dde43",
+        "preflight_pages_commit": "310cd12a2f2d2bdb9bdcdb1d22d3715f79b338aa",
+        "pages_local_commit": "3f66275a7a29b75e10a89acd3a43347e8e2e28af",
+        "pages_remote_commit": "3f66275a7a29b75e10a89acd3a43347e8e2e28af",
         "data_runtime_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2"
       },
       "retry": {
         "schema_version": "p2.20.2",
         "phase": "d1",
-        "date": "2026-12-28",
-        "status": "recovered",
-        "retry_delay_seconds": 90,
+        "date": "2026-12-29",
+        "status": "ok",
+        "retry_delay_seconds": 0,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T09:16:03.238220+08:00",
-            "finished_at": "2026-12-28T09:16:23.596836+08:00",
-            "exit_code": 1,
-            "stdout_tail": "",
-            "stderr_tail": "Traceback (most recent call last):\n  File \"/Users/suh/.local/share/tw-stock-runtime/tw-market-data/scripts/run_p27_d1_0915_update.py\", line 316, in <module>\n    main()\n  File \"/Users/suh/.local/share/tw-stock-runtime/tw-market-data/scripts/run_p27_d1_0915_update.py\", line 212, in main\n    regime = classify_0915(fetch_taiex_intraday(), args.decision_date)\n  File \"/Users/suh/.local/share/tw-stock-runtime/tw-market-data/src/tw_market_data/intraday_regime.py\", line 126, in fetch_taiex_intraday\n    quote = fetch_json(\n  File \"/Users/suh/.local/share/tw-stock-runtime/tw-market-data/src/tw_market_data/intraday_regime.py\", line 118, in fetch_json\n    return json.loads(response.read().decode(\"utf-8-sig\"))\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py\", line 355, in raw_decode\n    raise JSONDecodeError(\"Expecting value\", s, err.value) from None\njson.decoder.JSONDecodeError: Expecting value: line 22 column 1 (char 21)\n"
-          },
-          {
-            "attempt": 2,
-            "started_at": "2026-12-28T09:17:53.708432+08:00",
-            "finished_at": "2026-12-28T09:18:14.318603+08:00",
+            "started_at": "2026-12-29T09:16:04.915886+08:00",
+            "finished_at": "2026-12-29T09:17:43.251080+08:00",
             "exit_code": 0,
-            "stdout_tail": "{\"status\": \"published\", \"failed_step\": null, \"reason\": \"\", \"detail\": \"To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\\n   4b1b6e4..54f0dc7  main -> main\", \"schema_version\": \"p2.20.4\", \"phase\": \"d1\", \"date\": \"2026-12-28\", \"local_data_saved\": true, \"local_commit_created\": true, \"local_commit_detail\": \"[main 54f0dc7] data: publish D1 09:15 decision\\n 1 file changed, 53 insertions(+), 10 deletions(-)\", \"recorded_at\": \"2026-12-28T09:18:12.017795+08:00\"}\n",
+            "stdout_tail": "{\"status\": \"published\", \"failed_step\": null, \"reason\": \"\", \"detail\": \"To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\\n   3f4cf15..3f66275  main -> main\", \"schema_version\": \"p2.20.4\", \"phase\": \"d1\", \"date\": \"2026-12-29\", \"local_data_saved\": true, \"local_commit_created\": true, \"local_commit_detail\": \"[main 3f66275] data: publish D1 09:15 decision\\n 1 file changed, 78 insertions(+), 12 deletions(-)\", \"recorded_at\": \"2026-12-29T09:17:41.120392+08:00\"}\n",
             "stderr_tail": ""
           }
         ],
-        "recorded_at": "2026-12-28T09:18:14.318664+08:00"
+        "recorded_at": "2026-12-29T09:17:43.251128+08:00"
       },
       "publication": {
         "status": "published",
         "failed_step": null,
         "reason": "",
-        "detail": "To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\n   4b1b6e4..54f0dc7  main -> main",
+        "detail": "To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\n   3f4cf15..3f66275  main -> main",
         "schema_version": "p2.20.4",
         "phase": "d1",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "local_data_saved": true,
         "local_commit_created": true,
-        "local_commit_detail": "[main 54f0dc7] data: publish D1 09:15 decision\n 1 file changed, 53 insertions(+), 10 deletions(-)",
-        "recorded_at": "2026-12-28T09:18:12.017795+08:00"
+        "local_commit_detail": "[main 3f66275] data: publish D1 09:15 decision\n 1 file changed, 78 insertions(+), 12 deletions(-)",
+        "recorded_at": "2026-12-29T09:17:41.120392+08:00"
       },
       "freshness": {
         "schema_version": "p2.21",
-        "checked_at": "2026-12-28T09:20:00.204058+08:00",
-        "as_of_date": "2026-12-28",
+        "checked_at": "2026-12-29T09:20:05.661467+08:00",
+        "as_of_date": "2026-12-29",
         "calendar_source": "official_cache",
         "market_day": {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "status": "trading",
           "source": "weekday",
           "reason": "一般交易日"
         },
-        "previous_trading_date": "2026-12-24",
-        "next_trading_date": "2026-12-29",
-        "latest_data_date": "2026-12-24",
-        "expected_latest_data_date": "2026-12-24",
+        "previous_trading_date": "2026-12-28",
+        "next_trading_date": "2026-12-30",
+        "latest_data_date": "2026-12-28",
+        "expected_latest_data_date": "2026-12-28",
         "is_stale": false,
         "expectations": {
           "d1_0915": {
