@@ -1,10 +1,10 @@
 {
   "schema_version": "2.11.1",
   "rule_version": "p2.11_v2",
-  "decision_day_count": 45,
+  "decision_day_count": 46,
   "minimum_decision_days": 20,
   "status": "ready_for_review",
-  "candidate_count": 152,
+  "candidate_count": 154,
   "executed_count": 83,
   "win_rate_net": 0.3132530120481928,
   "avg_net_return": -0.014547990071032644,
@@ -16,7 +16,7 @@
   "settled_count": 88,
   "unsettled_count": 10,
   "outcome_counts": {
-    "not_traded": 54,
+    "not_traded": 56,
     "data_incomplete": 4,
     "executed": 83,
     "missing_or_invalid_signal": 3,
