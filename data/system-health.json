@@ -110,10 +110,10 @@
     "afterhours": {
       "schema_version": "p2.20.3",
       "phase": "afterhours",
-      "date": "2026-12-29",
-      "scheduled_at": "2026-12-29T15:30:00+08:00",
-      "checked_at": "2026-12-29T15:45:03.695778+08:00",
-      "actual_finished_at": "2026-12-29T15:32:28.898917+08:00",
+      "date": "2026-12-30",
+      "scheduled_at": "2026-12-30T15:30:00+08:00",
+      "checked_at": "2026-12-30T15:45:04.221303+08:00",
+      "actual_finished_at": "2026-12-30T15:32:31.600633+08:00",
       "status": "ok",
       "failed_step": null,
       "reasons": [],
@@ -145,57 +145,57 @@
       },
       "versions": {
         "preflight_data_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2",
-        "preflight_pages_commit": "d2673d74ff982c415c36e8d8e90eb21d49a2506a",
-        "pages_local_commit": "d7a941e4e2b5a0ac199b71c64e314ca0a30f50b0",
-        "pages_remote_commit": "d7a941e4e2b5a0ac199b71c64e314ca0a30f50b0",
+        "preflight_pages_commit": "39ef3594bb3221057f445ae2c8fbbac4a3a04980",
+        "pages_local_commit": "27aaf79cf8964cbafb13e00eb66147d1c5c26daf",
+        "pages_remote_commit": "27aaf79cf8964cbafb13e00eb66147d1c5c26daf",
         "data_runtime_commit": "d53527f4b207b54e5e716ad3a6aee9a7cbf9cca2"
       },
       "retry": {
         "schema_version": "p2.20.2",
         "phase": "afterhours",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "status": "ok",
         "retry_delay_seconds": 0,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-29T15:30:03.702945+08:00",
-            "finished_at": "2026-12-29T15:32:28.898917+08:00",
+            "started_at": "2026-12-30T15:30:04.323933+08:00",
+            "finished_at": "2026-12-30T15:32:31.600633+08:00",
             "exit_code": 0,
-            "stdout_tail": "_count\": 0\n  },\n  \"d2\": {\n    \"active_watch_count\": 5,\n    \"confirmed_entry_count\": 2,\n    \"data_incomplete_count\": 0\n  },\n  \"allocated_count\": 0,\n  \"shadow_only\": true,\n  \"telegram_buy_alerts\": false,\n  \"minute_capture_attempts\": [\n    {\n      \"stock_id\": \"3147\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 197,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 197\n    },\n    {\n      \"stock_id\": \"2464\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 266,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 266\n    },\n    {\n      \"stock_id\": \"6526\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 227,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 227\n    },\n    {\n      \"stock_id\": \"6214\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 223,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 223\n    },\n    {\n      \"stock_id\": \"4174\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 253,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 253\n    }\n  ]\n}\n{\"output\": \"/Users/suh/.local/share/tw-stock-runtime/tw-limitup-trading-playbook/data/p230-shadow-evaluation.json\", \"d1_records\": 197, \"d2_records\": 25}\n{\"status\": \"published\", \"failed_step\": null, \"reason\": \"\", \"detail\": \"To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\\n   670600c..d7a941e  main -> main\", \"schema_version\": \"p2.20.4\", \"phase\": \"afterhours\", \"date\": \"2026-12-29\", \"local_data_saved\": true, \"local_commit_created\": true, \"local_commit_detail\": \"[main d7a941e] data: publish 2026-12-29 after-hours dashboard\\n 7 files changed, 486 insertions(+), 47 deletions(-)\\n create mode 100644 data/daily/2026-12-29.json\", \"recorded_at\": \"2026-12-29T15:32:27.263540+08:00\"}\n{\"p3_development_gate\": \"not_ready\", \"p230_shadow_gate\": \"not_ready\"}\n",
-            "stderr_tail": ""
+            "stdout_tail": "\": [\n    \"p2.30_d1_confirmed_v1\",\n    \"p2.31_d2_reclaim_primary_gap_v1\"\n  ],\n  \"market_minute_verified\": true,\n  \"d1\": {\n    \"candidate_count\": 2,\n    \"confirmed_entry_count\": 0,\n    \"data_incomplete_count\": 0\n  },\n  \"d2\": {\n    \"active_watch_count\": 4,\n    \"confirmed_entry_count\": 2,\n    \"data_incomplete_count\": 0\n  },\n  \"allocated_count\": 0,\n  \"shadow_only\": true,\n  \"telegram_buy_alerts\": false,\n  \"minute_capture_attempts\": [\n    {\n      \"stock_id\": \"6526\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 214,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 214\n    },\n    {\n      \"stock_id\": \"6214\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 178,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 178\n    },\n    {\n      \"stock_id\": \"4174\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 134,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 134\n    },\n    {\n      \"stock_id\": \"6416\",\n      \"attempts\": [\n        {\n          \"provider\": \"Fugle\",\n          \"row_count\": 260,\n          \"status\": \"usable\"\n        }\n      ],\n      \"row_count\": 260\n    }\n  ]\n}\n{\"output\": \"/Users/suh/.local/share/tw-stock-runtime/tw-limitup-trading-playbook/data/p230-shadow-evaluation.json\", \"d1_records\": 199, \"d2_records\": 28}\n{\"status\": \"published\", \"failed_step\": null, \"reason\": \"\", \"detail\": \"To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\\n   e92b492..27aaf79  main -> main\", \"schema_version\": \"p2.20.4\", \"phase\": \"afterhours\", \"date\": \"2026-12-30\", \"local_data_saved\": true, \"local_commit_created\": true, \"local_commit_detail\": \"[main 27aaf79] data: publish 2026-12-30 after-hours dashboard\\n 4 files changed, 302 insertions(+), 27 deletions(-)\\n create mode 100644 data/daily/2026-12-30.json\", \"recorded_at\": \"2026-12-30T15:32:29.264887+08:00\"}\n{\"p3_development_gate\": \"not_ready\", \"p230_shadow_gate\": \"not_ready\"}\n",
+            "stderr_tail": "2026-02-20 failed: HTTP Error 525: <none>\n"
           }
         ],
-        "recorded_at": "2026-12-29T15:32:28.899036+08:00"
+        "recorded_at": "2026-12-30T15:32:31.600747+08:00"
       },
       "publication": {
         "status": "published",
         "failed_step": null,
         "reason": "",
-        "detail": "To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\n   670600c..d7a941e  main -> main",
+        "detail": "To https://github.com/hiroman2526/tw-limitup-trading-playbook.git\n   e92b492..27aaf79  main -> main",
         "schema_version": "p2.20.4",
         "phase": "afterhours",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "local_data_saved": true,
         "local_commit_created": true,
-        "local_commit_detail": "[main d7a941e] data: publish 2026-12-29 after-hours dashboard\n 7 files changed, 486 insertions(+), 47 deletions(-)\n create mode 100644 data/daily/2026-12-29.json",
-        "recorded_at": "2026-12-29T15:32:27.263540+08:00"
+        "local_commit_detail": "[main 27aaf79] data: publish 2026-12-30 after-hours dashboard\n 4 files changed, 302 insertions(+), 27 deletions(-)\n create mode 100644 data/daily/2026-12-30.json",
+        "recorded_at": "2026-12-30T15:32:29.264887+08:00"
       },
       "freshness": {
         "schema_version": "p2.21",
-        "checked_at": "2026-12-29T15:45:03.730157+08:00",
-        "as_of_date": "2026-12-29",
+        "checked_at": "2026-12-30T15:45:04.259411+08:00",
+        "as_of_date": "2026-12-30",
         "calendar_source": "official_cache",
         "market_day": {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "status": "trading",
           "source": "weekday",
           "reason": "一般交易日"
         },
-        "previous_trading_date": "2026-12-28",
-        "next_trading_date": "2026-12-30",
-        "latest_data_date": "2026-12-29",
-        "expected_latest_data_date": "2026-12-29",
+        "previous_trading_date": "2026-12-29",
+        "next_trading_date": "2026-12-31",
+        "latest_data_date": "2026-12-30",
+        "expected_latest_data_date": "2026-12-30",
         "is_stale": false,
         "expectations": {
           "d1_0915": {
