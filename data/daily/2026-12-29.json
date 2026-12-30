@@ -130,5 +130,245 @@
     "coverage_pct": 0.0,
     "source_counts": {},
     "missing_stock_ids": []
-  }
+  },
+  "paper_trading": {
+    "rule_version": "p2.11_v2",
+    "decision_date": "2026-12-30",
+    "candidate_count": 0,
+    "watch_count": 0,
+    "executed_count": 0,
+    "data_incomplete_count": 0,
+    "hold_review_count": 0,
+    "settled_count": 0,
+    "evidence_pending_count": 0,
+    "market_close_verified": true,
+    "output": "data/processed/p211_paper_trade_log.csv"
+  },
+  "paper_trading_records": [],
+  "p230_shadow": {
+    "schema_version": "p2.30.0",
+    "decision_date": "2026-12-30",
+    "baseline_rule_version": "p2.11_v2",
+    "shadow_rule_versions": [
+      "p2.30_d1_confirmed_v1",
+      "p2.31_d2_reclaim_primary_gap_v1"
+    ],
+    "market_minute_verified": true,
+    "d1": {
+      "candidate_count": 2,
+      "confirmed_entry_count": 0,
+      "data_incomplete_count": 0
+    },
+    "d2": {
+      "active_watch_count": 4,
+      "confirmed_entry_count": 2,
+      "data_incomplete_count": 0
+    },
+    "allocated_count": 0,
+    "shadow_only": true,
+    "telegram_buy_alerts": false,
+    "minute_capture_attempts": [
+      {
+        "stock_id": "6526",
+        "attempts": [
+          {
+            "provider": "Fugle",
+            "row_count": 214,
+            "status": "usable"
+          }
+        ],
+        "row_count": 214
+      },
+      {
+        "stock_id": "6214",
+        "attempts": [
+          {
+            "provider": "Fugle",
+            "row_count": 178,
+            "status": "usable"
+          }
+        ],
+        "row_count": 178
+      },
+      {
+        "stock_id": "4174",
+        "attempts": [
+          {
+            "provider": "Fugle",
+            "row_count": 134,
+            "status": "usable"
+          }
+        ],
+        "row_count": 134
+      },
+      {
+        "stock_id": "6416",
+        "attempts": [
+          {
+            "provider": "Fugle",
+            "row_count": 260,
+            "status": "usable"
+          }
+        ],
+        "row_count": 260
+      }
+    ]
+  },
+  "p230_shadow_records": [
+    {
+      "rule_version": "p2.30_d1_confirmed_v1",
+      "strategy": "D1確認突破",
+      "candidate_date": "2026-12-29",
+      "decision_date": "2026-12-30",
+      "stock_id": "2033",
+      "market": "TWSE",
+      "name": "佳大",
+      "industry": "鋼鐵工業",
+      "setup_type": "B",
+      "liquidity_tier": "FALLBACK_2000_4999",
+      "market_regime_0915": "",
+      "sector_confirmed": false,
+      "data_timestamp": "2026-12-30T09:15:00+08:00",
+      "data_source": "D0 event table",
+      "shadow_only": true,
+      "paper_status": "display_only",
+      "failure_reason": "liquidity_below_5000_lots"
+    },
+    {
+      "rule_version": "p2.30_d1_confirmed_v1",
+      "strategy": "D1確認突破",
+      "candidate_date": "2026-12-29",
+      "decision_date": "2026-12-30",
+      "stock_id": "6902",
+      "market": "TWSE",
+      "name": "GOGOLOOK",
+      "industry": "數位雲端",
+      "setup_type": "B",
+      "liquidity_tier": "FALLBACK_2000_4999",
+      "market_regime_0915": "",
+      "sector_confirmed": true,
+      "data_timestamp": "2026-12-30T09:15:00+08:00",
+      "data_source": "D0 event table",
+      "shadow_only": true,
+      "paper_status": "display_only",
+      "failure_reason": "liquidity_below_5000_lots"
+    },
+    {
+      "rule_version": "p2.31_d2_reclaim_primary_gap_v1",
+      "strategy": "D2重返確認",
+      "candidate_date": "",
+      "decision_date": "2026-12-29",
+      "stock_id": "6526",
+      "market": "TWSE",
+      "name": "達發",
+      "industry": "半導體業",
+      "setup_type": "",
+      "liquidity_tier": "",
+      "market_regime_0915": "",
+      "sector_confirmed": "False",
+      "data_timestamp": "2026-12-29T13:30:00.000+08:00",
+      "data_source": "Fugle:historical/candles:1m",
+      "shadow_only": "True",
+      "open_gap_pct": "0.0",
+      "stop_price": "858.0",
+      "paper_status": "not_eligible",
+      "failure_reason": "risk_distance_over_5pct",
+      "opening_range_high": "",
+      "signal_price": "927.0",
+      "signal_timestamp": "2026-12-29T12:55:00.000+08:00",
+      "entry_price": "927.0",
+      "entry_timestamp": "2026-12-29T12:56:00.000+08:00",
+      "signal_vwap": "896.950070323488",
+      "breakout_volume_ratio": "",
+      "relative_strength_pp": "3.4903905775424127",
+      "risk_distance_pct": "0.0744336569579288",
+      "d0_date": "2026-12-22",
+      "d1_date": "2026-12-23",
+      "reclaim_price": "925.0",
+      "confirmation_volume_ratio": "2.986666666666667",
+      "entry_bar_index": "197",
+      "holding_days": "",
+      "gross_return": "",
+      "net_return_15bps": "",
+      "net_return_30bps": "",
+      "exit_reason": "",
+      "exit_date": "",
+      "exit_timestamp": "",
+      "exit_price": "",
+      "sector_candidate_count": "",
+      "sector_median_return": "",
+      "sector_up_ratio": "",
+      "sector_taiex_return": "",
+      "sector_confirmation_status": ""
+    },
+    {
+      "rule_version": "p2.31_d2_reclaim_primary_gap_v1",
+      "strategy": "D2重返確認",
+      "d0_date": "2026-12-23",
+      "d1_date": "2026-12-24",
+      "decision_date": "2026-12-30",
+      "stock_id": "6214",
+      "market": "TWSE",
+      "name": "精誠",
+      "industry": "資訊服務業",
+      "sector_confirmed": false,
+      "open_gap_pct": 0.0,
+      "data_timestamp": "2026-12-30T13:30:00+08:00",
+      "data_source": "daily outcome + minute archive",
+      "shadow_only": true,
+      "paper_status": "not_eligible",
+      "failure_reason": "invalidation_breached_before_entry",
+      "reclaim_price": 235.0,
+      "stop_price": 226.5
+    },
+    {
+      "rule_version": "p2.31_d2_reclaim_primary_gap_v1",
+      "strategy": "D2重返確認",
+      "d0_date": "2026-12-24",
+      "d1_date": "2026-12-28",
+      "decision_date": "2026-12-30",
+      "stock_id": "4174",
+      "market": "TPEx",
+      "name": "浩鼎",
+      "industry": "生技醫療",
+      "sector_confirmed": false,
+      "open_gap_pct": 0.01875,
+      "data_timestamp": "2026-12-30T13:30:00+08:00",
+      "data_source": "daily outcome + minute archive",
+      "shadow_only": true,
+      "paper_status": "not_eligible",
+      "failure_reason": "invalidation_breached_before_entry",
+      "reclaim_price": 163.0,
+      "stop_price": 161.0
+    },
+    {
+      "rule_version": "p2.31_d2_reclaim_primary_gap_v1",
+      "strategy": "D2重返確認",
+      "d0_date": "2026-12-28",
+      "d1_date": "2026-12-29",
+      "decision_date": "2026-12-30",
+      "stock_id": "6416",
+      "market": "TWSE",
+      "name": "瑞祺電通",
+      "industry": "通信網路業",
+      "sector_confirmed": false,
+      "open_gap_pct": 0.0,
+      "data_timestamp": "2026-12-30T13:30:00.000+08:00",
+      "data_source": "Fugle:historical/candles:1m",
+      "shadow_only": true,
+      "paper_status": "not_eligible",
+      "failure_reason": "risk_distance_over_5pct",
+      "reclaim_price": 194.5,
+      "stop_price": 185.5,
+      "signal_timestamp": "2026-12-30T09:07:00.000+08:00",
+      "signal_price": 229.0,
+      "entry_timestamp": "2026-12-30T09:08:00.000+08:00",
+      "entry_price": 229.0,
+      "confirmation_volume_ratio": 3.029739776951673,
+      "signal_vwap": 224.11226235116115,
+      "relative_strength_pp": 10.454219356850569,
+      "risk_distance_pct": 0.18995633187772926,
+      "entry_bar_index": 8
+    }
+  ]
 }
