@@ -42,10 +42,10 @@
     "p2.30_d1_confirmed_v1": {
       "label": "D1確認突破（影子）",
       "normal": {
-        "candidate_count": 199,
+        "candidate_count": 201,
         "confirmed_entry_count": 0,
         "settled_count": 0,
-        "no_entry_count": 111,
+        "no_entry_count": 113,
         "data_incomplete_count": 88,
         "average_net_return": null,
         "median_net_return": null,
@@ -56,10 +56,10 @@
         "largest_winner_profit_contribution": null
       },
       "stress": {
-        "candidate_count": 199,
+        "candidate_count": 201,
         "confirmed_entry_count": 0,
         "settled_count": 0,
-        "no_entry_count": 111,
+        "no_entry_count": 113,
         "data_incomplete_count": 88,
         "average_net_return": null,
         "median_net_return": null,
@@ -71,7 +71,7 @@
       },
       "gate": {
         "status": "collecting",
-        "decision_day_count": 41,
+        "decision_day_count": 42,
         "checks": {
           "at_least_60_decision_days": false,
           "at_least_30_settled_entries": false,
@@ -90,11 +90,11 @@
     "p2.31_d2_reclaim_primary_gap_v1": {
       "label": "D2+高量重返（影子）",
       "normal": {
-        "candidate_count": 28,
+        "candidate_count": 30,
         "confirmed_entry_count": 0,
         "settled_count": 0,
-        "no_entry_count": 20,
-        "data_incomplete_count": 7,
+        "no_entry_count": 21,
+        "data_incomplete_count": 8,
         "average_net_return": null,
         "median_net_return": null,
         "win_rate": null,
@@ -104,11 +104,11 @@
         "largest_winner_profit_contribution": null
       },
       "stress": {
-        "candidate_count": 28,
+        "candidate_count": 30,
         "confirmed_entry_count": 0,
         "settled_count": 0,
-        "no_entry_count": 20,
-        "data_incomplete_count": 7,
+        "no_entry_count": 21,
+        "data_incomplete_count": 8,
         "average_net_return": null,
         "median_net_return": null,
         "win_rate": null,
@@ -584,10 +584,10 @@
           "largest_winner_profit_contribution": null
         },
         "未分類": {
-          "candidate_count": 60,
+          "candidate_count": 62,
           "confirmed_entry_count": 0,
           "settled_count": 0,
-          "no_entry_count": 60,
+          "no_entry_count": 62,
           "data_incomplete_count": 0,
           "average_net_return": null,
           "median_net_return": null,
@@ -614,10 +614,10 @@
           "largest_winner_profit_contribution": null
         },
         "True": {
-          "candidate_count": 54,
+          "candidate_count": 56,
           "confirmed_entry_count": 0,
           "settled_count": 0,
-          "no_entry_count": 27,
+          "no_entry_count": 29,
           "data_incomplete_count": 27,
           "average_net_return": null,
           "median_net_return": null,
@@ -644,10 +644,10 @@
           "largest_winner_profit_contribution": null
         },
         "資料不足": {
-          "candidate_count": 194,
+          "candidate_count": 196,
           "confirmed_entry_count": 0,
           "settled_count": 0,
-          "no_entry_count": 106,
+          "no_entry_count": 108,
           "data_incomplete_count": 88,
           "average_net_return": null,
           "median_net_return": null,
@@ -662,11 +662,11 @@
     "p2.31_d2_reclaim_primary_gap_v1": {
       "sector_confirmation": {
         "False": {
-          "candidate_count": 28,
+          "candidate_count": 30,
           "confirmed_entry_count": 0,
           "settled_count": 0,
-          "no_entry_count": 20,
-          "data_incomplete_count": 7,
+          "no_entry_count": 21,
+          "data_incomplete_count": 8,
           "average_net_return": null,
           "median_net_return": null,
           "win_rate": null,
@@ -692,11 +692,11 @@
           "largest_winner_profit_contribution": null
         },
         "資料不足": {
-          "candidate_count": 24,
+          "candidate_count": 26,
           "confirmed_entry_count": 0,
           "settled_count": 0,
-          "no_entry_count": 17,
-          "data_incomplete_count": 7,
+          "no_entry_count": 18,
+          "data_incomplete_count": 8,
           "average_net_return": null,
           "median_net_return": null,
           "win_rate": null,
